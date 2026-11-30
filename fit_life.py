@@ -25,6 +25,6 @@ print(f"Привет, {user_name}!")
 bmi_rounded = round(BMI, 1)
 print(f"Твой Индекс Массы Тела (ИМТ): {bmi_rounded}")
 
-water_rounded = round(water_needed, 0) 
-print(f"Ваша норма воды: {int(water_rounded)}мл в день.")
+water_rounded = round(water_needed, 0)
+print("Ваша норма воды: {int(water_rounded)}мл в день.")
 print("Расчет окончен. Будьте здоровы!")
