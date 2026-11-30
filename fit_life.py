@@ -1,22 +1,20 @@
-# Проект FitLife - MVP версия 1.0
-
 
 # 1. Знакомство
-user_name = input(f"Введите ваше имя: ")
+user_name = input("Введите ваше имя: ")
 print(f"Привет, {user_name}!")
 
 
-user_age = int(input(f"Введите ваш возраст: "))
+user_age = int(input("Введите ваш возраст: "))
 print(f"Привет, {user_age}!")
 
 # 2. Сбор данных
 
 user_weight = float(
-    input(f"Введите ваш вес (в кг): ")
+    input("Введите ваш вес (в кг): ")
 )
 
 user_height = float(
-    input(f"Введите ваш рост (в метрах, например 1.75): ")
+    input("Введите ваш рост (в метрах, например 1.75): ")
 )
 
 
