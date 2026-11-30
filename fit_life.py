@@ -17,8 +17,6 @@ user_height = float(
     input("Введите ваш рост (в метрах, например 1.75): ")
 )
 
-
-
 BMI = user_weight / (user_height * user_height)
 
 water_needed = user_weight * 30
