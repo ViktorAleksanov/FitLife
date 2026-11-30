@@ -13,12 +13,13 @@ user_height = float(input("Введите ваш рост (в метрах, на
 BMI = user_weight / (user_height * user_height)
 
 water_ml = user_weight * 30          # миллилитры
-water_l = water_ml / 1000     # литры
+water_l = water_ml / 1000            # литры
 
 print(f"Привет, {user_name}!")
 bmi_rounded = round(BMI, 1)
 print(f"Твой Индекс Массы Тела (ИМТ): {bmi_rounded}")
 
+# Округляем литры и выводим в литрах
 water_rounded = round(water_l, 3)
-print(f"Ваша норма воды: {water_ml} мл в день ).")
+print(f"Ваша норма воды: {water_rounded} литров в день.")
 print("Расчет окончен. Будьте здоровы!")
