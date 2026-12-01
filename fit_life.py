@@ -8,8 +8,11 @@ user_age = int(input("Введите ваш возраст: "))
 print(f"Привет, {user_age}!")
 
 # 2. Сбор данных
-user_weight = float(input("Введите ваш вес (в кг), например 72.5: "))
-user_height = float(input("Введите ваш рост (в метрах, например 1.75): "))
+user_weight = float(input( 
+    "Введите ваш вес (в кг), например 72.5: "))
+
+user_height = float(input( 
+    "Введите ваш рост (в метрах, например 1.75): "))
 
 BMI = user_weight / (user_height * user_height) 
 ML_IN_KG = 30
